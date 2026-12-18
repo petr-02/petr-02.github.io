@@ -1,5 +1,6 @@
 // lze vždy a.aa i a["aa"]?
 // případně by se dala přidat korekce vstupu do textové pole (do matice jen čísla, ne řetězec; do A, B čísla 1 až n)
+// v aplikaci je chyba pro větší n než určité číslo (už jsem pak neopravoval)
 
 const n=AA()		// počáteční fce, vytvoří část html, načte "n"
 function AA(){
